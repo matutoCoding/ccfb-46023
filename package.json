@@ -1,0 +1,17 @@
+{
+  "name": "leather-foil-studio",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "皮具烫金压纹预览系统 - TypeScript + WebGL2 自定义PBR",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "typecheck": "tsc --noEmit",
+    "preview": "vite preview --host 127.0.0.1 --port 4173"
+  },
+  "devDependencies": {
+    "typescript": "~5.6.3",
+    "vite": "^5.4.11"
+  }
+}
